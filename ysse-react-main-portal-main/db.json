@@ -1,0 +1,130 @@
+{
+  "notices": [
+    {
+      "id": "1",
+      "title": "Community Ideas Meetup — Registration Information",
+      "description": "A sample announcement explaining how young people can register interest in a community ideas meetup and learn about collaborative problem-solving.",
+      "category": "Event Announcement",
+      "date": "2026-12-03",
+      "status": "Published"
+    },
+    {
+      "id": "2",
+      "title": "Youth Volunteer Expressions of Interest",
+      "description": "An illustrative call for young people interested in volunteering, teamwork and contributing to community-focused initiatives.",
+      "category": "General Announcement",
+      "date": "2026-12-01",
+      "status": "Published"
+    },
+    {
+      "id": "3",
+      "title": "Design Thinking Fundamentals Workshop",
+      "description": "A sample training update introducing human-centred design, idea development and practical problem-solving activities.",
+      "category": "Training & Workshop",
+      "date": "2026-11-28",
+      "status": "Published"
+    },
+    {
+      "id": "4",
+      "title": "Internship Information Session",
+      "description": "A fictional notice describing an information session for students exploring internship pathways and workplace readiness.",
+      "category": "Internship Notice",
+      "date": "2026-11-25",
+      "status": "Published"
+    },
+    {
+      "id": "5",
+      "title": "Project Volunteer Recruitment Update",
+      "description": "An illustrative recruitment-style update outlining example volunteer roles, collaboration and participation expectations.",
+      "category": "Recruitment Notice",
+      "date": "2026-11-21",
+      "status": "Published"
+    },
+    {
+      "id": "6",
+      "title": "Youth Leadership Conversation — Recap",
+      "description": "A sample post-event recap highlighting communication, leadership and youth participation in a community setting.",
+      "category": "Event Announcement",
+      "date": "2026-11-18",
+      "status": "Published"
+    },
+    {
+      "id": "7",
+      "title": "Learning Circle: Communication Skills",
+      "description": "A fictional update about a peer-learning session focused on presentation, active listening and communication skills.",
+      "category": "Training & Workshop",
+      "date": "2026-11-14",
+      "status": "Published"
+    },
+    {
+      "id": "8",
+      "title": "Portal Demonstration Content Notice",
+      "description": "This sample entry demonstrates how general portal information can be published and displayed dynamically from an API.",
+      "category": "General Announcement",
+      "date": "2026-11-10",
+      "status": "Published"
+    }
+  ],
+  "events": [
+    {
+      "id": "1",
+      "title": "Youth Innovation & Ideas Meetup",
+      "description": "A sample community gathering for sharing ideas, meeting peers and discussing local challenges.",
+      "category": "Community",
+      "date": "2026-12-12",
+      "time": "03:00 PM",
+      "location": "Online",
+      "status": "Upcoming"
+    },
+    {
+      "id": "2",
+      "title": "Design Thinking Workshop",
+      "description": "A practical sample session introducing empathy mapping, idea generation and prototype thinking.",
+      "category": "Learning",
+      "date": "2026-12-18",
+      "time": "07:00 PM",
+      "location": "Online",
+      "status": "Upcoming"
+    },
+    {
+      "id": "3",
+      "title": "Youth Leadership Conversation",
+      "description": "An illustrative discussion on teamwork, communication and responsible youth leadership.",
+      "category": "Leadership",
+      "date": "2027-01-08",
+      "time": "04:00 PM",
+      "location": "Online",
+      "status": "Upcoming"
+    },
+    {
+      "id": "4",
+      "title": "Community Collaboration Session",
+      "description": "A fictional event demonstrating a collaborative session for exploring community-focused ideas.",
+      "category": "Community",
+      "date": "2026-11-20",
+      "time": "05:00 PM",
+      "location": "Online",
+      "status": "Past"
+    },
+    {
+      "id": "5",
+      "title": "Career Readiness Learning Circle",
+      "description": "A sample learning event about CV preparation, interview confidence and professional communication.",
+      "category": "Learning",
+      "date": "2026-11-10",
+      "time": "06:00 PM",
+      "location": "Online",
+      "status": "Past"
+    },
+    {
+      "id": "6",
+      "title": "Youth Impact Dialogue",
+      "description": "An illustrative past event focused on youth participation and positive social change.",
+      "category": "Leadership",
+      "date": "2026-10-25",
+      "time": "04:00 PM",
+      "location": "Online",
+      "status": "Past"
+    }
+  ]
+}
