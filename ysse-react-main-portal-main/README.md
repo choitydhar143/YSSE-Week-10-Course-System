@@ -207,3 +207,51 @@ Required screenshot checklist:
 - Inline validation errors
 - Successful demonstration confirmation
 - Desktop and mobile responsive layouts
+
+## Live Deployment
+
+**Live Website:** https://ysse-week10-course-system-vercel.vercel.app
+
+**GitHub Repository:** https://github.com/choitydhar143/YSSE-Week-10-Course-System
+
+### Deployment Platform
+- Hosting: Vercel
+- Framework: React + Vite
+- Build Command: npm run build
+- Output Directory: dist
+- Branch: main
+
+### Week 10 Assignment
+This project includes a responsive Course & Program
+System with dynamic course listing, course details,
+search and filtering, and a validated enrollment
+demonstration form.
+
+Note: Course information is illustrative sample data.
+Enrollment is frontend-only and does not submit or
+store applications on an official YSSE server.
+
+## Deployment Note
+
+The project is deployed using Vercel.
+
+Live Website:
+https://ysse-week10-course-system-vercel.vercel.app
+
+GitHub Repository:
+https://github.com/choitydhar143/YSSE-Week-10-Course-System
+
+Hosting: Vercel
+Framework: React + Vite
+Build Command: npm run build
+Output Directory: dist
+Branch: main
+
+Note: Course information is illustrative sample data.
+Enrollment is frontend-only and does not submit or
+store applications on an official YSSE server.
+
+The Notices and Events features use a local JSON
+Server API during development. The local API at
+localhost:3001 is not automatically available
+in production.
